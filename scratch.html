@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scratch Page - BYU Cheer</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #222;
+}
+
+.nav {
+  background: #111;
+  padding: 12px;
+  text-align: center;
+}
+
+.nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  color: #7aa7ff;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="scratch.html">Scratch</a>
+  <a href="app.html">Snake Game</a>
+</nav>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="card">
+  <h1>My Favorite Hobby: BYU Cheer</h1>
+  <p>Cheer has taught me teamwork, discipline, and confidence through performance and competition.</p>
+</div>
+
+<!-- WHY I LOVE CHEER -->
+<div class="card">
+  <h2>Why I Love Cheer</h2>
+  <ul>
+    <li>Teamwork and trust
+        <ol>my fav teammates
+            <li>sofie</li>
+            <li>jane</li>
+        </ol>
+    </li>
+    <li>High energy performances</li>
+    <li>Competing at a national level</li>
+  </ul>
+  </ol>
+</div>
+
+<!-- GALLERY -->
+<div class="card">
+  <h2>BYU Cheer Gallery</h2>
+
+  <div class="gallery">
+    <img src="byu-football-cheerleaders-throwback-uniforms-kansas-state.jpg" alt="BYU Logo">
+    <img src="emilycannon.webp" alt="Cheer Stunt">
+    <img src="EnanJ3rpOMv6MvaMCSSY2lprPzvwQyTxgqR6URN6.webp" alt="Cheer Team">
+    <img src="hb0YQ0pABVXBxUJtKlRBwsue6z6EAGCIVIPcVER8.webp" alt="Competition">
+  </div>
+</div>
+
+<!-- VIDEO -->
+<div class="card">
+  <h2>Cheer Highlight Video</h2>
+  <iframe width="100%" height="400"
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- TABLEAU -->
+<div class="card">
+  <h2>BYU Cheer Performance Data</h2>
+
+  <iframe
+    src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:embed=y&:display_count=yes"
+    width="100%"
+    height="500"
+    style="border:none;">
+  </iframe>
+
+  <p style="font-size: 12px; color: gray;">
+    Interactive visualization placeholder (can be replaced with BYU cheer dataset)
+  </p>
+</div>
+
+</div>
+
+</body>
+</html>
